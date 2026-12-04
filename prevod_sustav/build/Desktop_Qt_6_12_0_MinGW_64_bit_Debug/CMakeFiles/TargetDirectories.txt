@@ -1,0 +1,7 @@
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/prevod_sustav.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+C:/Users/uzivatel/Documents/prevod_sustav/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
